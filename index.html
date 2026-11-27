@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Landscape design, native planting and outdoor living in Frisco, Texas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frisco Landscape Co.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--rust:#b4321f;--cream:#f1e9d6;--paper:#f6f3ec;--ink:#1b211e;--dark:#171d1a;--mist:#dde3e1;--peach:#e9a58c;--serif:"Cormorant Garamond","Sorts Mill Goudy",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#f6f3ec}}
+:root[data-theme="dark"]{--paper:#f6f3ec}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.05}
+em{font-style:italic;color:var(--rust)}
+.dk em{color:var(--peach)}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:600;margin-bottom:14px}
+.dk .eyebrow{color:#c9b9a3}
+/* nav */
+nav{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:20;color:#fff;background:transparent;border-bottom:1px solid transparent;transition:background .3s,color .3s,border-color .3s}
+nav.solid{color:var(--ink);background:rgba(246,243,236,.95);backdrop-filter:blur(8px);border-bottom-color:#0001}
+nav .pill{border-color:currentColor}
+nav:not(.solid) .logo small{color:#ffffffcc}
+nav:not(.solid) .logo i{border-color:#fff;background:linear-gradient(transparent 50%,var(--rust) 50%)}
+nav:not(.solid) .logo,nav:not(.solid) ul{text-shadow:0 1px 10px #0006}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none}
+.logo i{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--rust);background:linear-gradient(var(--paper) 50%,var(--rust) 50%)}
+.logo b{font:500 19px var(--serif);display:block;line-height:1}
+.logo small{font-size:7px;letter-spacing:.2em;text-transform:uppercase;display:block;color:#555}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center;font-size:12.5px}
+nav ul a{text-decoration:none}
+.pill{border:1px solid var(--ink);border-radius:99px;padding:7px 16px;font-weight:600}
+@media(max-width:760px){nav li:not(:last-child){display:none}}
+/* hero */
+.hero{position:relative;min-height:92vh;color:#fff;display:flex;align-items:flex-end;background:linear-gradient(#b9c3d6 0%,#e8c9a8 22%,#caa979 30%,#7a5230 52%,#3b2a1a 80%,#1b140d 100%)}
+.hero:before{content:"";position:absolute;left:0;right:0;top:34%;height:14%;background:linear-gradient(transparent,#efe3d0aa,transparent)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;padding-bottom:56px;width:100%}
+.hero h1{font-size:clamp(48px,7.2vw,92px);text-shadow:0 2px 24px #0006}
+.hero h1 em{color:var(--peach)}
+.hero p{max-width:430px;font-size:14px;color:#f4ede2}
+.btn{display:inline-flex;gap:8px;align-items:center;background:var(--rust);color:#fff;border:0;border-radius:99px;padding:12px 22px;font:600 13px var(--sans);text-decoration:none;cursor:pointer}
+.tel{font:400 24px var(--serif);margin-left:22px;border-bottom:1px solid #fff8}
+.note{position:absolute;right:28px;top:48px;width:260px;background:#6f737a99;backdrop-filter:blur(8px);border-radius:12px;padding:16px 18px;font-size:12px}
+.note h3{font-size:24px;margin-bottom:6px}
+.kick{position:absolute;left:28px;top:60px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#fff9}
+.kick i{display:block;font:italic 14px var(--serif);text-transform:none;letter-spacing:0;margin-top:4px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.note{display:none}}
+/* intro */
+.intro{padding:90px 0}
+.intro .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(30px,3.6vw,46px);line-height:1.15}
+.photo{border-radius:16px;position:relative;overflow:hidden;min-height:300px}
+.photo span{position:absolute;left:12px;right:12px;bottom:12px;background:#f6f3ece8;border-radius:8px;padding:8px 12px;font-size:10.5px;line-height:1.4}
+.p-soil{background:radial-gradient(circle at 50% 70%,#9aa3a8 0 10%,transparent 11%),linear-gradient(#4a4540,#2b2926);min-height:340px}
+/* tide */
+.tide{position:relative;color:#fff;padding:90px 0;background:linear-gradient(135deg,#1f3a22,#2f5a2b 40%,#3d3a26)}
+.tide h2{font-size:clamp(34px,4vw,52px);margin-bottom:60px}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.band{border-top:1px solid #fff4;padding-top:16px}
+.band small{font:italic 13px var(--serif);color:#e7d9c6}
+.band h3{font-size:26px;margin:6px 0 10px}
+.band p{font-size:12.5px;color:#ede6da}
+.band ul{padding:0;margin:10px 0 0;list-style:none;font-size:11px;display:flex;gap:12px;flex-wrap:wrap;color:#e7d9c6}
+.band li:before{content:"•";color:#e5675a;margin-right:5px}
+.sect{position:absolute;right:28px;top:90px;width:210px;background:#0006;border:1px solid #fff2;border-radius:10px;padding:12px;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.sect svg{width:100%;margin-top:6px}
+@media(max-width:760px){.bands{grid-template-columns:1fr}.sect{display:none}}
+/* calendar */
+.cal{background:var(--cream);padding:80px 0}
+.cal .top{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-bottom:40px}
+.cal h2{font-size:clamp(32px,4vw,50px)}
+.cal .top p{font-size:13px;max-width:420px;justify-self:end}
+.gantt{overflow-x:auto}
+.grid{min-width:760px;display:grid;grid-template-columns:150px repeat(12,1fr);row-gap:14px;align-items:center;font-size:12px}
+.grid .m{font-size:9px;text-align:center;color:#555;letter-spacing:.1em}
+.bar{height:22px;border-radius:5px;font-size:8.5px;color:#fff;padding:4px 8px;white-space:nowrap;background:var(--ink)}
+.bar.g{background:#5f6b60}.bar.r{background:var(--rust)}.bar.b{background:#7f9aa0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:50px}
+.three h3{font-size:22px}.three p{font-size:12px;color:#444}
+@media(max-width:760px){.cal .top,.three{grid-template-columns:1fr}.cal .top p{justify-self:start}}
+/* prices */
+.price{background:var(--dark);color:#f4efe6;padding:90px 0}
+.price .wrap{display:grid;grid-template-columns:.9fr 1.3fr;gap:70px}
+.price h2{font-size:clamp(34px,4vw,52px)}
+.price .intro-t{font-size:12px;color:#bdb8ae;margin:20px 0 28px}
+.p-plant{min-height:260px;border-radius:14px;background:radial-gradient(ellipse at 40% 90%,#4f8f35 0 18%,transparent 19%),linear-gradient(#dfe3e2,#aeb9b6)}
+.row{border-bottom:1px solid #fff2;padding:16px 0}
+.row div{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.row h3{font-size:24px}.row b{font:400 22px var(--serif)}
+.row p{font-size:11.5px;color:#bdb8ae;margin:6px 0 0;max-width:460px}
+.wont{margin-top:28px;border:1px solid #fff3;border-radius:12px;padding:18px 20px;font-size:12px;color:#d6d0c4}
+.wont h3{font-style:italic;font-size:19px;margin-bottom:8px}
+@media(max-width:760px){.price .wrap{grid-template-columns:1fr;gap:40px}}
+/* soils */
+.soils{background:var(--mist);padding:90px 0}
+.soils .top{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;margin-bottom:40px}
+.soils h2{font-size:clamp(32px,4vw,50px)}
+.soils .top p{font-size:12.5px;max-width:380px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:8px;padding:14px 16px;box-shadow:0 8px 24px #0001;font-size:11px}
+.card small{color:var(--rust);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.card h3{font-size:20px;margin:3px 0 6px;line-height:1.1}
+@media(max-width:760px){.soils .top{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}}
+/* faq */
+.faq{padding:90px 0}
+.faq .wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:60px}
+.faq h2{font-size:clamp(32px,4vw,50px)}
+.p-succ{min-height:260px;margin-top:30px;background:radial-gradient(circle at 30% 55%,#b8503f 0 22%,transparent 23%),radial-gradient(circle at 65% 60%,#c96a55 0 20%,transparent 21%),linear-gradient(#9fb0b6,#d9d2c6)}
+details{border-top:1px solid #0002;padding:16px 0}
+details:last-child{border-bottom:1px solid #0002}
+summary{list-style:none;display:flex;justify-content:space-between;cursor:pointer;font:400 20px var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--rust);font:400 22px var(--sans)}
+details[open] summary:after{content:"×"}
+details p{font-size:12.5px;color:#444;margin:10px 0 0;max-width:560px}
+@media(max-width:760px){.faq .wrap{grid-template-columns:1fr}}
+/* contact */
+.contact{background:linear-gradient(#2a2d2b,#1b1e1d);color:#fff;padding:90px 0 30px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:70px}
+.contact h2{font-size:clamp(38px,5vw,62px)}
+.contact p{font-size:12.5px;color:#cfc9bd;max-width:340px;margin:20px 0}
+form{background:#ffffff0d;border:1px solid #fff2;border-radius:18px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:#cfc9bd;display:block}
+input,select,textarea{width:100%;margin-top:6px;background:#0008;border:1px solid #fff2;border-radius:6px;color:#fff;padding:10px;font:13px var(--sans)}
+.full{grid-column:1/-1}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid #fff2;display:flex;justify-content:space-between;font-size:10.5px;color:#aaa;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr;gap:40px}}
+
+.vbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0003 0%,#0000 35%,#0009 100%)}
+.hero:before{display:none}
+.hero .wrap,.note,.kick{z-index:2}
+.reel{position:relative;background:#0e1210;color:#fff;padding:0}
+.reel video{display:block;width:100%;max-height:78vh;object-fit:cover}
+.reel .cap{position:absolute;left:28px;bottom:28px;max-width:420px;text-shadow:0 2px 16px #0009}
+.reel .cap h2{font-size:clamp(28px,3.6vw,44px)}
+.reel .cap p{font-size:12.5px;margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){.vbg,.reel video{display:none}}
+.tel{white-space:nowrap;margin-left:0}.hero .wrap>div:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}.hero .wrap>div:last-child p{flex-basis:100%;margin:0}.hero .wrap{grid-template-columns:1fr;gap:14px;padding-bottom:64px}.hero .wrap .eyebrow{color:#ffffffd0;margin:0}.hero p{font-size:16px;max-width:380px}
+.vbg{image-rendering:auto}
+@media(max-width:760px){
+.hero{display:block;min-height:0;background:var(--dark)}
+.vbg{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:834/432;object-fit:contain;background:#000}
+.hero:after{inset:0 0 auto 0;height:calc(100vw*432/834);background:linear-gradient(#0007,transparent 40%)}
+.hero .wrap{padding:30px 24px 52px}
+.hero h1{font-size:clamp(40px,12vw,54px)}
+.hero .wrap>div:last-child{margin-top:4px}
+}
+@media(max-width:760px){
+.hero{background:radial-gradient(130% 45% at 50% 0%,#2a4f73 0%,transparent 72%),linear-gradient(180deg,#14261f 0%,#0f1a16 100%)}
+.vbg{background:transparent;-webkit-mask-image:linear-gradient(#000 70%,transparent 100%);mask-image:linear-gradient(#000 70%,transparent 100%)}
+.hero .wrap{margin-top:-34px;padding:0 24px 56px}
+.hero .wrap .eyebrow{color:#cfe0d6}
+.hero h1{text-shadow:0 2px 18px #0008}
+.hero p{color:#e8efe9}
+}
+.vbg2{display:none}
+@media(max-width:760px){
+.vbg2{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(30px) saturate(1.15);transform:scale(1.25);z-index:0}
+.hero:before{display:block;content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0a141026 0%,#0a141066 55%,#0a141099 100%)}
+.vbg{z-index:2}
+.hero:after{z-index:3}
+.hero .wrap{z-index:4}
+.hero{overflow:hidden;background:#14261f}
+}
+.vbg2{background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+@media(max-width:760px){
+.hero{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+.vbg{flex:none}
+.hero .wrap{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;padding-top:12px;padding-bottom:40px}
+}
+@media(max-width:760px){
+.hero{min-height:0}
+.hero .wrap{flex:none;justify-content:flex-start;padding-bottom:150px}
+}
+@media(max-width:760px){
+.hero{min-height:calc(100vh - 24px);min-height:calc(100svh - 24px)}
+.hero .wrap{flex:1;justify-content:center;padding-bottom:40px}
+}
+@media(max-width:760px){
+.hero{min-height:0}
+.hero .wrap{flex:none;justify-content:flex-start;padding:0 24px 56px}
+}
+.p-plant{background:none;min-height:0}.p-plant img{display:block;width:100%;height:auto}
+@media(max-width:760px){.p-plant{margin-left:-28px;margin-right:-28px;border-radius:0}.p-plant img{width:100%;height:auto}}
+.p-succ{background:none;min-height:0}.p-succ img{display:block;width:100%;height:auto}
+.p-plant video{display:block;width:100%;height:auto;background:#000}
+.services{padding:90px 0;background:var(--paper)}
+.services h2{font-size:clamp(32px,4vw,50px);max-width:720px;margin-bottom:48px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+.svc h3{font-size:26px;padding-bottom:12px;border-bottom:1px solid #0003;margin-bottom:6px}
+.svc ul{list-style:none;margin:0;padding:0}
+.svc li{padding:11px 0;border-bottom:1px solid #0001;font-size:13.5px;line-height:1.45}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.services{padding:64px 0}.svc{grid-template-columns:1fr;gap:32px}}
+#contact-page{display:none;min-height:100vh;padding-top:150px}
+body.view-contact #contact-page{display:block}
+body.view-contact>header.hero,body.view-contact>section{display:none}
+.cp-info{display:grid;gap:24px;margin-top:30px}
+.cp-info h3{font:400 21px var(--serif);margin:0 0 4px}
+.contact .cp-info p{margin:0;max-width:none;font-size:12.5px}
+.cp-back{display:inline-block;margin-top:30px;font-size:12px;color:#cfc9bd}
+.thanks{display:none;grid-column:1/-1;color:#e9a58c;font-size:13px;margin:0}
+@media(max-width:760px){nav ul{gap:14px}nav li:nth-last-child(2){display:block}}
+nav .pill,nav li{white-space:nowrap}
+.logo{min-width:0}
+@media(max-width:760px){
+nav .wrap{padding:0 16px}
+.logo b{font-size:16px;white-space:nowrap}
+.logo small{font-size:6.5px;white-space:nowrap}
+nav ul{gap:10px;font-size:12px;flex-shrink:0}
+nav .pill{padding:6px 11px;font-size:12px}
+}
+.gantt{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gantt::-webkit-scrollbar{display:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top"><i></i><span><b>Frisco Landscape Co.</b><small>Design and Build</small></span></a>
+<ul><li><a href="#services">Services</a></li><li><a href="#bands">Approach</a></li><li><a href="#year">The year</a></li><li><a href="#prices">Prices</a></li><li><a href="#where">Areas</a></li><li><a href="#questions">Questions</a></li><li><a href="#contact-us">Contact</a></li><li><a class="pill" href="tel:9725550106">972-555-0106</a></li></ul>
+</div></nav>
+
+<header class="hero dk" id="top">
+<div class="vbg2" aria-hidden="true"></div>
+<video class="vbg" autoplay muted loop playsinline preload="metadata" poster="./image-1.jpg" aria-hidden="true"><source src="./video-1.mp4" type="video/mp4"></video>
+
+
+<div class="wrap">
+<div class="eyebrow">Landscape design, Frisco TX</div>
+<h1>Yards built for <em>North Texas</em> weather.</h1>
+<div><p>Native planting, outdoor living and drainage, designed for Texas heat and clay.</p>
+<a class="btn" href="#contact">Book a free estimate →</a></div>
+</div></header>
+
+<section class="intro"><div class="wrap">
+<h2>Most yards in Frisco were <em>landscaped</em> for the day the builder handed over the keys, not for the clay, the July heat or the hail. We design for all three, so your yard still looks good in August.</h2>
+<div class="photo p-soil"><span>North Texas black clay. It cracks in August and holds water in April. Everything here starts with a spade in it.</span></div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+<div class="eyebrow">What we do</div>
+<h2>Everything the <em>garden</em> needs, from planting to upkeep.</h2>
+<div class="svc">
+<div><h3>Garden care</h3><ul><li>Lawn and landscape maintenance</li><li>Commercial contract maintenance</li><li>Shrub and hedge trimming</li><li>Green waste and debris removal</li></ul></div>
+<div><h3>Trees</h3><ul><li>Tree trimming and pruning</li><li>Tree removal</li><li>Crown reduction, thinning and lifting</li></ul></div>
+<div><h3>Landscaping and building</h3><ul><li>Landscaping</li><li>Planting schemes</li><li>Planting</li><li>Fencing</li><li>Custom trash and bin enclosures</li></ul></div>
+<div><h3>Drainage and water</h3><ul><li>Drainage and grading</li><li>Irrigation installation and repair</li></ul></div>
+</div></div></section>
+<section class="reel dk" aria-label="Garden film"><video autoplay muted loop playsinline preload="metadata" poster="./image-2.jpg"><source src="./video-2.mp4" type="video/mp4"></video><div class="cap"><div class="eyebrow">The plan, from above</div><h2>Every bed has a <em>reason</em>.</h2><p>From the first sketch to the finished edge, nothing is placed until we have walked the lot and tested the soil.</p></div></section>
+<section class="tide dk" id="bands">
+<div class="sect">Section through the yard<svg viewBox="0 0 200 50"><path d="M0 12 Q60 12 80 36 Q100 46 120 36 Q140 12 200 12" fill="none" stroke="#fff" stroke-width="1.5"/></svg></div>
+<div class="wrap">
+<div class="eyebrow">Our approach</div>
+<h2>One yard, <em>three zones</em> of planting.</h2>
+<div class="bands">
+<div class="band"><small>01, the low spot</small><h3>Plants that handle wet and dry</h3><p>Low corners flood after a spring storm and bake by August. Deep-rooted natives take both, and they hold the soil in place.</p><ul><li>Inland sea oats</li><li>Switchgrass</li><li>Texas sedge</li></ul></div>
+<div class="band"><small>02, the beds</small><h3>Color from spring to frost</h3><p>Planting beds get the best of the soil and a drip line. Salvias and muhly grass bring color and movement, and they keep going through the heat.</p><ul><li>Autumn sage</li><li>Gulf muhly</li><li>Turk’s cap</li></ul></div>
+<div class="band"><small>03, the hot edge</small><h3>Full sun and reflected heat</h3><p>Along the driveway and the south fence, the heat is brutal. Tough, silver-leaved plants and yuccas on a gravel mulch look sharp and need little water.</p><ul><li>Red yucca</li><li>Texas sage</li><li>Mexican feathergrass</li></ul></div>
+</div></div></section>
+
+<section class="cal" id="year"><div class="wrap">
+<div class="top"><h2>The weather sets the <em>calendar</em>, so we follow it.</h2><p>Plant in July and you spend the summer babysitting a hose. So we build in the dry months and plant in the fall, when the roots can settle in before the next summer.</p></div>
+<div class="gantt"><div class="grid">
+<span></span><span class="m">J</span><span class="m">F</span><span class="m">M</span><span class="m">A</span><span class="m">M</span><span class="m">J</span><span class="m">J</span><span class="m">A</span><span class="m">S</span><span class="m">O</span><span class="m">N</span><span class="m">D</span>
+<span>Site walks</span><span class="bar" style="grid-column:2/14">Year-round, we come to you</span>
+<span>Plans drawn</span><span class="bar g" style="grid-column:2/8">Design and revisions</span>
+<span>Grading and building</span><span class="bar r" style="grid-column:7/11">Hot and dry: best for building</span>
+<span>Planting</span><span class="bar" style="grid-column:4/6">Spring</span><span class="bar" style="grid-column:11/13">Fall, the best time</span>
+<span>First big storm</span><span class="bar b" style="grid-column:4/8">Storm season: we check drainage</span>
+</div></div>
+<div class="three">
+<div><h3>Design in winter</h3><p>Winter is the quiet season, so there’s time to walk your lot, test the soil and draw a plan before spring.</p></div>
+<div><h3>Build in late summer</h3><p>August and September, when the clay is dry and stable. We book those months from the winter plans.</p></div>
+<div><h3>Plant in the fall</h3><p>October and November planting means the roots grow all winter and you barely touch the hose the first summer.</p></div>
+</div></div></section>
+
+<section class="price dk" id="prices"><div class="wrap">
+<div><div class="eyebrow">Price guide</div><h2>What things <em>usually</em> cost here.</h2><p class="intro-t">Sample ranges for typical Frisco lots. Your quote is written after the site visit, line by line, and it doesn’t move unless you change the plan.</p><div class="photo p-plant"><video autoplay muted loop playsinline preload="metadata" width="886" height="1774" poster="./image-3.jpg" aria-label="A finished garden at dusk with lit planters, a stepping-stone path and a lawn"><source src="./video-3.mp4" type="video/mp4"></video></div></div>
+<div>
+<div class="row"><div><h3>Site visit</h3><b>$150</b></div><p>An hour walking the lot with you, a soil check and a look at drainage and irrigation. Credited in full if you go ahead with a design.</p></div>
+<div class="row"><div><h3>Planting plan</h3><b>$900 to $1,800</b></div><p>A drawn plan with every plant named, sized and placed by how much sun and water each spot gets. Yours to build yourself if you like.</p></div>
+<div class="row"><div><h3>Planting beds, installed</h3><b>$3,500 to $9,000</b></div><p>Beds dug and amended, drip irrigation, mulch, edging and planting, all drawn to the plan.</p></div>
+<div class="row"><div><h3>Whole back yard</h3><b>$35,000 to $90,000+</b></div><p>Design and build: grading, drainage, irrigation, patios, planting and lighting. Most of the cost is what goes under the ground, which is the part that keeps the rest alive.</p></div>
+<div class="wont"><h3>Things we won’t put in your yard</h3>Landscape fabric under the beds. It blocks air and water, and the weeds root on top of it anyway. Plants that need daily water in July. They die the first August or run up your water bill. Sod in deep shade. It thins out within two seasons.</div>
+</div></div></section>
+
+<section class="soils" id="where"><div class="wrap">
+<div class="top"><h2>Big lots, tough clay and <em>plenty</em> of sun.</h2><p>Where you live shapes the plan before we arrive. Here is how the work changes across Frisco and the towns around it.</p></div>
+<div class="cards">
+<div class="card"><small>Home base</small><h3>Frisco</h3>Most lots here sit on expansive black clay. Good drainage and deep-rooted natives matter more than anything else.</div>
+<div class="card"><small>Next door</small><h3>Plano and Allen</h3>Older lots with mature trees. Shade planting, tree care and irrigation updates.</div>
+<div class="card"><small>North</small><h3>Prosper and Celina</h3>New builds on bare lots. Full design and build, from the first grade to the last plant.</div>
+<div class="card"><small>East and west</small><h3>McKinney, The Colony and Little Elm</h3>Same weather, same clay.</div>
+</div>
+<div class="card" style="margin-top:18px;max-width:420px"><small>Further out</small><h3>Lewisville, Flower Mound and Southlake</h3>Ask and we’ll say honestly if it’s too far.</div>
+</div></section>
+
+<section class="faq" id="questions"><div class="wrap">
+<div><div class="eyebrow">Honest answers</div><h2>Things people ask us before they hire us.</h2><div class="photo p-succ"><img src="./image-4.jpg" width="736" height="1308" alt="A garden at dusk with a curved lit gravel path, palm trees and stepping stones across the lawn" loading="lazy"></div></div>
+<div>
+<details open><summary>Will native plants survive a Texas summer?</summary><p>Yes, once they are established. The first season they need regular water. After that, deep-rooted natives handle the heat far better than most imported plants.</p></details>
+<details><summary>Can’t you just put in a French drain?</summary><p>Sometimes that’s the right answer, and we’ll say so. But a drain has to empty somewhere, and on flat clay lots there often isn’t a lower spot to send it to. A planted swale or bed lets the water soak in where it lands.</p></details>
+<details><summary>Do I have to go all native?</summary><p>No. Natives do the heavy lifting in the hottest, driest spots. Everywhere else, plant what you love.</p></details>
+<details><summary>Do you work with my HOA?</summary><p>Yes. Many Frisco neighborhoods need HOA approval for changes, so we prepare the drawings and plant list you submit.</p></details>
+<details><summary>Do you do lawn mowing or weekly upkeep?</summary><p>Yes. We offer maintenance plans for homes and commercial properties. Ask us for a quote.</p></details>
+</div></div></section>
+
+<section class="contact dk" id="contact"><div class="wrap">
+<div><div class="eyebrow">Start with a site visit</div><h2>Send us your <em>yard</em> photos.</h2><p>Tell us roughly where you are and what the yard looks like now. We reply the same week and book a site visit.</p><div style="font:400 26px var(--serif)">972-555-0106</div><p style="font-size:11px">Monday to Friday, 7 to 5. Saturdays by appointment.</p></div>
+<form onsubmit="return false">
+<label>Name<input></label><label>Phone<input></label>
+<label>Neighborhood<select><option>Frisco</option><option>Plano</option><option>McKinney</option><option>Prosper</option><option>Other</option></select></label>
+<label>What you need<select><option>Site visit</option><option>Planting plan</option><option>Planting beds</option><option>Whole yard</option><option>Maintenance</option></select></label>
+<label class="full">What does the yard do in July?<textarea rows="3" placeholder="Lawn is brown by August, beds flood in spring, nothing grows under the oak..."></textarea></label>
+<div><button class="btn" type="button">Send →</button></div>
+</form></div>
+<div class="wrap"><footer><span>Frisco Landscape Co., Frisco TX</span><span>Landscape design, native planting and outdoor living</span><a href="#top">Back to top</a></footer></div>
+</section>
+<script>(function(){var n=document.querySelector('nav');function f(){n.classList.toggle('solid',document.body.classList.contains('view-contact')||(window.scrollY||0)>window.innerHeight*0.8)}f();addEventListener('scroll',f,{passive:true})})();</script>
+<script>(function(){var a=document.querySelector('.vbg'),b=document.querySelector('.vbg2');if(a&&b&&a.poster){b.style.backgroundImage='url("'+a.poster+'")'}})();</script>
+<main id="contact-page" class="contact dk"><div class="wrap">
+<div><div class="eyebrow">Contact</div><h1 style="font-size:clamp(38px,5vw,62px)">Get in <em>touch</em>.</h1>
+<p>Tell us roughly where you are and what the yard looks like now. We reply the same week and book a site visit.</p>
+<a href="tel:9725550106" style="font:400 30px var(--serif);text-decoration:none;border-bottom:1px solid #fff6">972-555-0106</a>
+<div class="cp-info">
+<div><h3>Hours</h3><p>Monday to Friday, 7 to 5. Saturdays by appointment.</p></div>
+<div><h3>Where we work</h3><p>Frisco, Plano, Allen, Prosper, Celina, McKinney, The Colony and Little Elm. Ask about nearby towns.</p></div>
+</div>
+<a class="cp-back" href="#top">← Back to home</a></div>
+<form onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block'">
+<label>Name<input required></label><label>Phone<input type="tel" required></label>
+<label>Neighborhood<select><option>Frisco</option><option>Plano</option><option>McKinney</option><option>Prosper</option><option>Other</option></select></label>
+<label>What you need<select><option>Site visit</option><option>Planting plan</option><option>Planting beds</option><option>Whole yard</option><option>Maintenance</option></select></label>
+<label class="full">What does the yard do in July?<textarea rows="4" placeholder="Lawn is brown by August, beds flood in spring, nothing grows under the oak..."></textarea></label>
+<div><button class="btn" type="submit">Send →</button></div>
+<p class="thanks full">Thank you. We will reply, usually the same week.</p>
+</form></div>
+<div class="wrap"><footer><span>Frisco Landscape Co., Frisco TX</span><span>Landscape design, native planting and outdoor living</span><a href="#top">Back to home</a></footer></div>
+</main>
+<script>(function(){var was=false;function r(){var c=location.hash==='#contact-us';document.body.classList.toggle('view-contact',c);document.title=c?'Contact | Frisco Landscape Co.':'Frisco Landscape Co.';if(c){window.scrollTo(0,0)}else if(was){var t=location.hash&&document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView()},0);else window.scrollTo(0,0)}was=c;window.dispatchEvent(new Event('scroll'))}addEventListener('hashchange',r);r()})();</script>
+<script>(function(){var g=document.querySelector('.gantt');if(!g||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var dir=1,hold=800,last=0,pos=0,speed=24,userUntil=0;function touch(){userUntil=Date.now()+3000}['touchstart','touchmove','pointerdown','wheel','mousedown'].forEach(function(e){g.addEventListener(e,touch,{passive:true})});function tick(t){requestAnimationFrame(tick);var dt=Math.min(64,t-(last||t));last=t;var max=g.scrollWidth-g.clientWidth;if(max<=0||!g.clientWidth)return;var r=g.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(Date.now()<userUntil){pos=g.scrollLeft;return}if(hold>0){hold-=dt;return}pos+=dir*speed*dt/1000;if(pos>=max){pos=max;dir=-1;hold=1200}else if(pos<=0){pos=0;dir=1;hold=1200}g.scrollLeft=pos}requestAnimationFrame(tick)})();</script>
+</body>
+</html>
